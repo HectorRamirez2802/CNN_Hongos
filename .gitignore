@@ -1,0 +1,28 @@
+# Dataset (pesado, no se sube al repo)
+dataset/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Checkpoints de entrenamiento (si generas otros modelos intermedios)
+*.h5
+checkpoints/
+logs/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
